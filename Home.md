@@ -1,1 +1,1 @@
-Welcome to the The_Lone_Sentry wiki!
+Welcome to the The Lone Sentry wiki!
